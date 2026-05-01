@@ -1,0 +1,14 @@
+{% extends 'layouts/page.html' %}
+
+{% block content %} 
+
+
+{% if request.user.is_authenticated %}
+    <h1>Welcome, {{ request.user.username }}!</h1>
+{% else %}
+    <h1>Django Starter Template</h1>
+    <h3>Please log in or sign up.</h3>
+{% endif %}
+    
+
+{% endblock %}
