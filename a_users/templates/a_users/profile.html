@@ -33,10 +33,10 @@
 {% endif %}
 
 <div class="text-center">
-	<h1>{{ username }}</h1>
+	<h1>{{ display_name }}</h1>
 	<div class="text-gray-400 mb-2 -mt-3">@{{ username }}</div>
-	{% if bio %}
-	<div class="mt-8">{{ bio }}</div>
+	{% if info %}
+	<div class="mt-8">{{ info }}</div>
 	{% endif %}
 </div>
 

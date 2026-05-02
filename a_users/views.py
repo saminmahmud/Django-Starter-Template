@@ -19,7 +19,8 @@ def profile_view(request):
     context = {
         "avatar": request.user.avatar,
         "username": request.user.username,
-        "bio" : request.user.profile.bio,
+        "display_name": request.user.display_name,
+        "info": request.user.info,
         "is_verified": email_address.verified,
         "form": form,
     }
