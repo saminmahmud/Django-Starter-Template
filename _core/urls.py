@@ -1,6 +1,6 @@
 from django.contrib import admin
 from django.urls import include, path
-from a_core import settings
+from _core import settings
 from a_home.views import *
 from django.conf.urls.static import static
 

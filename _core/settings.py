@@ -74,7 +74,7 @@ AUTHENTICATION_BACKENDS = [
     'allauth.account.auth_backends.AuthenticationBackend',
 ]
 
-ROOT_URLCONF = 'a_core.urls'
+ROOT_URLCONF = '_core.urls'
 
 TEMPLATES = [
     {
@@ -91,7 +91,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'a_core.wsgi.application'
+WSGI_APPLICATION = '_core.wsgi.application'
 
 
 # Database
