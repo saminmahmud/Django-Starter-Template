@@ -14,15 +14,8 @@ A modern Django 6.0 starter template with user authentication, custom user model
 - **Static Files & Media** - Properly configured static and media directories
 - **Template System** - Base templates with layouts and includes for reusability
 - **Admin Interface** - Pre-configured Django admin with custom fieldsets
-
-## Dependencies
-
-- **django** >= 6.0.4 - Web framework
-- **django-allauth** >= 65.16.1 - Authentication (Signup, Login, Social Auth)
-- **django-cleanup** >= 9.0.0 - Automatic cleanup of unused files
-- **pillow** >= 12.2.0 - Image processing
-- **python-decouple** >= 3.8 - Environment variable management
-- **whitenoise** >= 6.12.0 - Static file serving for production
+- **CORS Support** - django-cors-headers for cross-origin requests (useful for separate frontend)
+- **Browser Reload** - django-browser-reload for automatic browser refresh during development
 
 ## Installation
 

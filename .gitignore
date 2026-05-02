@@ -8,7 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
-
 .env
+
+# Django specific files
 db.sqlite3
-media/
+
+# Media files
+media/.gitkeep
+
+# Django collected static files
+staticfiles/
