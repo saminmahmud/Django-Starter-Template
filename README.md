@@ -17,60 +17,6 @@ A modern Django 6.0 starter template with user authentication, custom user model
 - **CORS Support** - django-cors-headers for cross-origin requests (useful for separate frontend)
 - **Browser Reload** - django-browser-reload for automatic browser refresh during development
 
-## Installation
-
-### Prerequisites
-- Python >= 3.14
-- pip or uv (Python package manager)
-
-### Setup Steps
-
-1. **Clone the project**
-   ```bash
-    git clone https://github.com/saminmahmud/Django-Starter-Template.git
-    cd Django-Starter-Template
-   ```
-
-2. **Create a virtual environment** (using uv)
-   ```bash
-   uv venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-   ```
-
-3. **Install dependencies**
-   ```bash
-   uv pip install -e .
-   # OR using pip
-   pip install -r requirements.txt
-   ```
-
-4. **Create .env file** (for environment variables)
-   ```bash
-   cp .env.example .env
-   ```
-
-5. **Run migrations**
-   ```bash
-   python manage.py migrate
-   ```
-
-6. **Create a superuser**
-   ```bash
-   python manage.py createsuperuser
-   ```
-
-7. **Collect static files**
-   ```bash
-   python manage.py collectstatic
-   ```
-
-8. **Run development server**
-   ```bash
-   python manage.py runserver
-   ```
-
-   Access the application at `http://127.0.0.1:8000/`
-
 ### Authentication
 - Django-allauth handles signup, login, and social authentication
 - Configured templates in `templates/` directory
@@ -108,10 +54,89 @@ The template system uses a modular approach:
 - **Media files** - User uploads (avatars) at `/media/`
 - **django-cleanup** - Automatically removes old files when updated
 
-## Support
+## Installation
 
+### Prerequisites
+- Python >= 3.14
+- pip or uv (Python package manager)
+
+### Clone the repository
+   ```bash
+    git clone https://github.com/saminmahmud/Django-Starter-Template.git . && rm -rf .git
+   ```
+
+### Setup with UV (Recommended)
+
+1. **Install UV** (if not already installed)
+   ```bash
+   pip install uv
+   ```
+
+2. **Install dependencies**
+   ```bash
+   uv sync
+   ```
+
+3. **Activate virtual environment**
+   ```bash
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   ```
+
+4. **Create .env file** (for environment variables)
+   ```bash
+   cp .env.example .env
+   ```
+
+5. **Run migrations**
+   ```bash
+   python manage.py migrate
+   ```
+
+6. **Create a superuser**
+   ```bash
+   python manage.py createsuperuser
+   ```
+
+7. **Run development server**
+   ```bash
+   python manage.py runserver
+   ```
+
+### Setup with Pip
+
+1. **Create Virtual Environment**
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate  # Linux/macOS
+   .venv\Scripts\activate     # Windows
+   ```
+
+2. **Install dependencies**
+   ```bash
+   pip install -r requirements.txt
+   pip install --upgrade pip
+   ```
+
+3. **Run migrations**
+   ```bash
+   python manage.py migrate
+   ```
+
+4. **Create a superuser**
+   ```bash
+   python manage.py createsuperuser
+   ```
+
+5. **Run development server**
+   ```bash
+   python manage.py runserver
+   ```
+
+   Access the application at `http://127.0.0.1:8000/` or `http://localhost:8000/`.
+
+
+## Support
 For issues or questions, please create an issue in the repository.
 
 ---
-
 Happy coding! 🚀
