@@ -2,7 +2,7 @@ from django.apps import AppConfig
 
 
 class AUsersConfig(AppConfig):
-    name = 'a_users'
+    name = 'apps.users'
     
     def ready(self):
-        import a_users.signals
+        import apps.users.signals

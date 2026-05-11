@@ -2,7 +2,7 @@ from django.contrib import messages
 from django.shortcuts import redirect, render
 from django.contrib.auth.decorators import login_required
 from allauth.account.models import EmailAddress
-from a_users.forms import ChangeAvatarForm
+from apps.users.forms import ChangeAvatarForm
 from django.contrib.auth import logout
 
 
@@ -24,12 +24,12 @@ def profile_view(request):
         "is_verified": email_address.verified,
         "form": form,
     }
-    return render(request, 'a_users/profile.html', context)
+    return render(request, 'users/profile.html', context)
 
 
 @login_required
 def profile_settings_view(request):
-    return render(request, 'a_users/profile_settings.html')
+    return render(request, 'users/profile_settings.html')
 
 
 @login_required
@@ -49,4 +49,4 @@ def profile_delete_view(request):
         messages.success(request, 'Account deleted successfully.')
         return redirect('home')
     
-    return render(request, 'a_users/profile_delete.html')
+    return render(request, 'users/profile_delete.html')

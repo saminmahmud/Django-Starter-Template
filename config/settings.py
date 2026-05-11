@@ -58,8 +58,8 @@ INSTALLED_APPS = [
     'corsheaders', # CORS headers for cross-origin requests
 
     # apps
-    'a_home',
-    'a_users',
+    'apps.home',
+    'apps.users',
 
     # third-party apps
     'allauth',
@@ -88,7 +88,7 @@ AUTHENTICATION_BACKENDS = [
     'allauth.account.auth_backends.AuthenticationBackend',
 ]
 
-ROOT_URLCONF = '_core.urls'
+ROOT_URLCONF = 'config.urls'
 
 TEMPLATES = [
     {
@@ -100,13 +100,13 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
-                'a_home.cprocs.project_title',
+                'apps.home.context_processors.project_title',
             ],
         },
     },
 ]
 
-WSGI_APPLICATION = '_core.wsgi.application'
+WSGI_APPLICATION = 'config.wsgi.application'
 
 
 # Database
@@ -173,7 +173,7 @@ MEDIA_ROOT = BASE_DIR / 'media'
 LOGIN_REDIRECT_URL = '/'
 LOGOUT_REDIRECT_URL = '/'
 
-AUTH_USER_MODEL = 'a_users.CustomUser'
+AUTH_USER_MODEL = 'users.CustomUser'
 
 SITE_ID = 1
 

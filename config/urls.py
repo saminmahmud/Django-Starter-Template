@@ -1,14 +1,14 @@
 from django.contrib import admin
 from django.urls import include, path
-from _core import settings
-from a_home.views import *
+from config import settings
+from apps.home.views import *
 from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('accounts/', include('allauth.urls')),
     path('', home_view, name='home'),
-    path('users/', include('a_users.urls')),
+    path('users/', include('apps.users.urls')),
     
     path("__reload__/", include("django_browser_reload.urls")),
 ]
