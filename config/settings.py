@@ -17,7 +17,7 @@ from decouple import config
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-PROJECT_TITLE = "My App"
+PROJECT_TITLE = "Django Starter Template"
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
@@ -31,19 +31,6 @@ DEBUG = config("DEBUG", default=False, cast=bool)
 
 ALLOWED_HOSTS = config("ALLOWED_HOSTS", default="localhost,127.0.0.1").split(",")
 
-# Trusted frontend origins that are allowed to make unsafe requests (POST, PUT, DELETE)
-# to the Django backend without failing CSRF validation.
-# Add your frontend URLs here (NOT backend URLs).
-CSRF_TRUSTED_ORIGINS = config("CSRF_TRUSTED_ORIGINS", default="http://localhost:3000,http://localhost:5173").split(",")
-
-# Specifies which frontend origins are allowed to make cross-origin API requests
-# to the Django backend. Required when frontend and backend run on different domains/ports.
-CORS_ALLOWED_ORIGINS = config("CORS_ALLOWED_ORIGINS", default="http://localhost:3000,http://localhost:5173").split(",")
-
-# Allow cookies, authorization headers, or sessions to be included in cross-origin requests.
-# Required if you are using authentication (e.g., login/session) from a separate frontend.
-CORS_ALLOW_CREDENTIALS = True 
-
 # Application definition
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -55,7 +42,6 @@ INSTALLED_APPS = [
     'django_cleanup.apps.CleanupConfig',
     'django.contrib.sites',
     'django_browser_reload', # Browser reload for development
-    'corsheaders', # CORS headers for cross-origin requests
 
     # apps
     'apps.home',
@@ -67,8 +53,10 @@ INSTALLED_APPS = [
     'allauth.socialaccount',
 ]
 
+if DEBUG:
+    INSTALLED_APPS += ['whitenoise.runserver_nostatic']  # Use WhiteNoise's static file handling in development
+
 MIDDLEWARE = [
-    'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',

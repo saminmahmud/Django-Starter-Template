@@ -1,11 +1,11 @@
 # Django Starter Template
 
-A modern Django 6.0 starter template with user authentication, custom user model, and image upload functionality.
+A modern Django starter template with user authentication, custom user model, and image upload functionality.
 
 ## Features
 
 ✨ **Key Features:**
-- **Django 6.0.4** - Latest Django framework
+- **Django** - Latest Django framework
 - **Custom User Model** - Extended Django AbstractUser with image field
 - **User Authentication** - Django-allauth integration for authentication
 - **User Profiles** - One-to-One Profile model for additional user information
@@ -14,7 +14,6 @@ A modern Django 6.0 starter template with user authentication, custom user model
 - **Static Files & Media** - Properly configured static and media directories
 - **Template System** - Base templates with layouts and includes for reusability
 - **Admin Interface** - Pre-configured Django admin with custom fieldsets
-- **CORS Support** - django-cors-headers for cross-origin requests (useful for separate frontend)
 - **Browser Reload** - django-browser-reload for automatic browser refresh during development
 
 ### Authentication
