@@ -30,7 +30,7 @@ A modern Django starter template with user authentication, custom user model, an
 - **STATIC_URL** - Static files URL (`/static/`)
 - **MEDIA_URL** - Media files URL (`/media/`)
 
-### Admin Configuration (a_users/admin.py)
+### Admin Configuration (users/admin.py)
 CustomUserAdmin uses fieldsets to organize admin form:
 ```python
 fieldsets = UserAdmin.fieldsets + (
